@@ -1,0 +1,7 @@
+.lake
+work
+__pycache__
+code.txt
+C13/Tables.lean
+C13/Check*.lean
+C13/Final.lean

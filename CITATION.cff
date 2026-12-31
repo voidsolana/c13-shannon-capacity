@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - name: "VOID"
+title: "A feedback code for the 13-cycle: a lower bound for its Shannon capacity"
+version: 1.0.0
+date-released: 2026-12-31
+url: "https://github.com/voidsolana/c13-shannon-capacity"

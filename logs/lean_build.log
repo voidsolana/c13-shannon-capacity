@@ -1,0 +1,16 @@
+✔ [6422/6450] Built C13.Tables (13s)
+✔ [6424/6450] Built C13.Check7 (17s)
+✔ [6426/6450] Built C13.Check0 (17s)
+✔ [6428/6450] Built C13.Check2 (17s)
+✔ [6430/6450] Built C13.Check4 (17s)
+✔ [6432/6450] Built C13.Check5 (17s)
+✔ [6434/6450] Built C13.Check8 (17s)
+✔ [6436/6450] Built C13.Check9 (17s)
+✔ [6438/6450] Built C13.Check1 (17s)
+✔ [6440/6450] Built C13.Check6 (17s)
+✔ [6442/6450] Built C13.Check3 (17s)
+✔ [6444/6450] Built C13.Final (74s)
+⚠ [6446/6450] Built C13.Capacity (14s)
+info: C13/Capacity.lean:499:0: 'C13.c13_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6448/6450] Built C13 (11s)
+Build completed successfully (6450 jobs).

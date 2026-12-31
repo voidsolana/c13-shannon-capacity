@@ -1,0 +1,6 @@
+VALID  56 tables, 3900 rows, 879516 pairs
+Theta(C13) > 6.30297788834428154117
+control base: FAIL final set has a clash
+control row: FAIL final set has a clash
+control free: FAIL final set has a clash
+control twin: FAIL final set has a clash
